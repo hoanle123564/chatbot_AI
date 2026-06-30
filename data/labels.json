@@ -1,0 +1,49 @@
+{
+    "intent_labels": [
+        "GREETING",
+        "FIND_DOCTOR",
+        "ASK_AVAILABLE_SLOT",
+        "BOOK_APPOINTMENT",
+        "CONFIRM_BOOKING",
+        "CANCEL_BOOKING",
+        "PROVIDE_INFO",
+        "OUT_OF_SCOPE",
+        "EMERGENCY"
+    ],
+    "specialty_labels": [
+        "NO_SPECIALTY",
+        "NOI_TONG_QUAT",
+        "TAI_MUI_HONG",
+        "HO_HAP",
+        "DA_LIEU",
+        "TIEU_HOA",
+        "TIM_MACH",
+        "THAN_KINH",
+        "CO_XUONG_KHOP",
+        "SAN_PHU_KHOA",
+        "NHI_KHOA",
+        "RANG_HAM_MAT",
+        "MAT",
+        "TAM_LY_TAM_THAN",
+        "TIET_NIEU"
+    ],
+    "ner_labels": [
+        "O",
+        "B-SYMPTOM",
+        "I-SYMPTOM",
+        "B-DURATION",
+        "I-DURATION",
+        "B-LOCATION",
+        "I-LOCATION",
+        "B-DATE",
+        "I-DATE",
+        "B-TIME",
+        "I-TIME",
+        "B-CONSULTATION_TYPE",
+        "I-CONSULTATION_TYPE",
+        "B-DOCTOR_NAME",
+        "I-DOCTOR_NAME",
+        "B-SPECIALTY",
+        "I-SPECIALTY"
+    ]
+}

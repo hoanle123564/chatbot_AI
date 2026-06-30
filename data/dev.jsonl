@@ -1,0 +1,3 @@
+{"tokens":["Tôi","bị","ho","và","đau","họng"],"intent":"FIND_DOCTOR","specialties":["TAI_MUI_HONG","HO_HAP"],"ner_tags":["O","O","B-SYMPTOM","O","B-SYMPTOM","I-SYMPTOM"]}
+{"tokens":["Tôi","muốn","khám","da","liễu","online"],"intent":"FIND_DOCTOR","specialties":["DA_LIEU"],"ner_tags":["O","O","O","B-SPECIALTY","I-SPECIALTY","B-CONSULTATION_TYPE"]}
+{"tokens":["Tôi","chọn","9h","sáng","mai"],"intent":"BOOK_APPOINTMENT","specialties":["NO_SPECIALTY"],"ner_tags":["O","O","B-TIME","I-TIME","B-DATE"]}

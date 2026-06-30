@@ -1,0 +1,8 @@
+{"tokens":["Tôi","bị","ho","và","đau","họng","3","ngày","muốn","khám","online","ở","Đà","Nẵng"],"intent":"FIND_DOCTOR","specialties":["TAI_MUI_HONG","HO_HAP"],"ner_tags":["O","O","B-SYMPTOM","O","B-SYMPTOM","I-SYMPTOM","B-DURATION","I-DURATION","O","O","B-CONSULTATION_TYPE","O","B-LOCATION","I-LOCATION"]}
+{"tokens":["Tôi","bị","đau","bụng","sau","khi","ăn"],"intent":"FIND_DOCTOR","specialties":["TIEU_HOA","NOI_TONG_QUAT"],"ner_tags":["O","O","B-SYMPTOM","I-SYMPTOM","O","O","O"]}
+{"tokens":["Tôi","muốn","khám","da","liễu","online"],"intent":"FIND_DOCTOR","specialties":["DA_LIEU"],"ner_tags":["O","O","O","B-SPECIALTY","I-SPECIALTY","B-CONSULTATION_TYPE"]}
+{"tokens":["Mai","bác","sĩ","còn","lịch","không"],"intent":"ASK_AVAILABLE_SLOT","specialties":["NO_SPECIALTY"],"ner_tags":["B-DATE","O","O","O","O","O"]}
+{"tokens":["Tôi","chọn","9h","sáng","mai"],"intent":"BOOK_APPOINTMENT","specialties":["NO_SPECIALTY"],"ner_tags":["O","O","B-TIME","I-TIME","B-DATE"]}
+{"tokens":["Tôi","xác","nhận","đặt","lịch"],"intent":"CONFIRM_BOOKING","specialties":["NO_SPECIALTY"],"ner_tags":["O","O","O","O","O"]}
+{"tokens":["Xin","chào"],"intent":"GREETING","specialties":["NO_SPECIALTY"],"ner_tags":["O","O"]}
+{"tokens":["Tôi","bị","đau","ngực","khó","thở"],"intent":"EMERGENCY","specialties":["TIM_MACH","HO_HAP"],"ner_tags":["O","O","B-SYMPTOM","I-SYMPTOM","B-SYMPTOM","I-SYMPTOM"]}
