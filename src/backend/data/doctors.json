@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "name": "BS. Nguyễn Văn An",
+    "specialty": "TAI_MUI_HONG",
+    "city": "Đà Nẵng",
+    "supports_online": true,
+    "active": true,
+    "price": 200000
+  },
+  {
+    "id": 2,
+    "name": "BS. Trần Minh Hùng",
+    "specialty": "HO_HAP",
+    "city": "Đà Nẵng",
+    "supports_online": true,
+    "active": true,
+    "price": 250000
+  },
+  {
+    "id": 3,
+    "name": "BS. Lê Thị Mai",
+    "specialty": "NOI_TONG_QUAT",
+    "city": "Đà Nẵng",
+    "supports_online": true,
+    "active": true,
+    "price": 180000
+  },
+  {
+    "id": 4,
+    "name": "BS. Phạm Quốc Bảo",
+    "specialty": "RANG_HAM_MAT",
+    "city": "Hà Nội",
+    "supports_online": false,
+    "active": true,
+    "price": 300000
+  },
+  {
+    "id": 5,
+    "name": "BS. Võ Thu Hà",
+    "specialty": "DA_LIEU",
+    "city": "Hồ Chí Minh",
+    "supports_online": true,
+    "active": false,
+    "price": 230000
+  }
+]

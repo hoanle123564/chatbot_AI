@@ -1,0 +1,42 @@
+[
+  {
+    "id": 101,
+    "doctor_id": 1,
+    "date": "2026-07-02",
+    "start_time": "08:00",
+    "end_time": "08:30",
+    "is_booked": true
+  },
+  {
+    "id": 102,
+    "doctor_id": 1,
+    "date": "2026-07-02",
+    "start_time": "09:00",
+    "end_time": "09:30",
+    "is_booked": false
+  },
+  {
+    "id": 103,
+    "doctor_id": 2,
+    "date": "2026-07-02",
+    "start_time": "10:00",
+    "end_time": "10:30",
+    "is_booked": false
+  },
+  {
+    "id": 104,
+    "doctor_id": 3,
+    "date": "2026-07-03",
+    "start_time": "14:00",
+    "end_time": "14:30",
+    "is_booked": false
+  },
+  {
+    "id": 105,
+    "doctor_id": 4,
+    "date": "2026-07-03",
+    "start_time": "15:00",
+    "end_time": "15:30",
+    "is_booked": false
+  }
+]

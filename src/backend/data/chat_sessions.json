@@ -1,0 +1,463 @@
+{
+  "string": {
+    "state": "START",
+    "collected_info": {
+      "symptoms": [
+        "ho",
+        "đau họng,"
+      ],
+      "duration": "1 ngày,",
+      "consultation_type": "bệnh",
+      "location": "Hiện tại tôi đang bị ho và đau họng. Tôi muốn đặt lịch khám bệnh hôm nay",
+      "specialties": [
+        "TAI_MUI_HONG",
+        "HO_HAP",
+        "NOI_TONG_QUAT"
+      ],
+      "specialty": null
+    },
+    "recommended_doctors": [],
+    "available_slots": [],
+    "selected_doctor": null,
+    "selected_slot": null,
+    "patient_name": null,
+    "patient_phone": null,
+    "reason": "ho, đau họng, 1 ngày,",
+    "booking": null
+  },
+  "1": {
+    "state": "ASK_LOCATION",
+    "collected_info": {
+      "symptoms": [
+        "đau họng"
+      ],
+      "duration": "3 ngày",
+      "consultation_type": "bệnh",
+      "location": null,
+      "specialties": [
+        "TAI_MUI_HONG",
+        "HO_HAP",
+        "NOI_TONG_QUAT"
+      ],
+      "specialty": null
+    },
+    "recommended_doctors": [],
+    "available_slots": [],
+    "selected_doctor": null,
+    "selected_slot": null,
+    "patient_name": null,
+    "patient_phone": null,
+    "reason": "đau họng 3 ngày",
+    "booking": null
+  },
+  "user_001": {
+    "state": "WAIT_SELECT_DOCTOR",
+    "collected_info": {
+      "symptoms": [
+        "ho đau họng"
+      ],
+      "duration": "3 ngày",
+      "consultation_type": "online",
+      "location": "Đà Nẵng",
+      "specialties": [
+        "TAI_MUI_HONG",
+        "HO_HAP",
+        "NOI_TONG_QUAT"
+      ],
+      "specialty": null
+    },
+    "recommended_doctors": [
+      {
+        "id": 1,
+        "name": "BS. Nguyễn Văn An",
+        "specialty": "TAI_MUI_HONG",
+        "city": "Đà Nẵng",
+        "supports_online": true,
+        "active": true,
+        "price": 200000,
+        "available_slots": [
+          {
+            "id": 101,
+            "doctor_id": 1,
+            "date": "2026-07-02",
+            "start_time": "08:00",
+            "end_time": "08:30",
+            "is_booked": false,
+            "index": 1
+          },
+          {
+            "id": 102,
+            "doctor_id": 1,
+            "date": "2026-07-02",
+            "start_time": "09:00",
+            "end_time": "09:30",
+            "is_booked": false,
+            "index": 2
+          }
+        ],
+        "index": 1
+      },
+      {
+        "id": 2,
+        "name": "BS. Trần Minh Hùng",
+        "specialty": "HO_HAP",
+        "city": "Đà Nẵng",
+        "supports_online": true,
+        "active": true,
+        "price": 250000,
+        "available_slots": [
+          {
+            "id": 103,
+            "doctor_id": 2,
+            "date": "2026-07-02",
+            "start_time": "10:00",
+            "end_time": "10:30",
+            "is_booked": false,
+            "index": 1
+          }
+        ],
+        "index": 2
+      },
+      {
+        "id": 3,
+        "name": "BS. Lê Thị Mai",
+        "specialty": "NOI_TONG_QUAT",
+        "city": "Đà Nẵng",
+        "supports_online": true,
+        "active": true,
+        "price": 180000,
+        "available_slots": [
+          {
+            "id": 104,
+            "doctor_id": 3,
+            "date": "2026-07-03",
+            "start_time": "14:00",
+            "end_time": "14:30",
+            "is_booked": false,
+            "index": 1
+          }
+        ],
+        "index": 3
+      }
+    ],
+    "available_slots": [],
+    "selected_doctor": null,
+    "selected_slot": null,
+    "patient_name": null,
+    "patient_phone": null,
+    "reason": "ho đau họng 3 ngày",
+    "booking": null
+  },
+  "f11d1806-fdaf-4e08-9447-bde49f75a62b": {
+    "state": "WAIT_SELECT_SLOT",
+    "collected_info": {
+      "symptoms": [
+        "ho đau họng"
+      ],
+      "duration": "3 ngày",
+      "consultation_type": "online",
+      "location": "Đà Nẵng",
+      "specialties": [
+        "TAI_MUI_HONG",
+        "HO_HAP",
+        "NOI_TONG_QUAT"
+      ],
+      "specialty": null
+    },
+    "recommended_doctors": [
+      {
+        "id": 1,
+        "name": "BS. Nguyễn Văn An",
+        "specialty": "TAI_MUI_HONG",
+        "city": "Đà Nẵng",
+        "supports_online": true,
+        "active": true,
+        "price": 200000,
+        "available_slots": [
+          {
+            "id": 101,
+            "doctor_id": 1,
+            "date": "2026-07-02",
+            "start_time": "08:00",
+            "end_time": "08:30",
+            "is_booked": false,
+            "index": 1
+          },
+          {
+            "id": 102,
+            "doctor_id": 1,
+            "date": "2026-07-02",
+            "start_time": "09:00",
+            "end_time": "09:30",
+            "is_booked": false,
+            "index": 2
+          }
+        ],
+        "index": 1
+      },
+      {
+        "id": 2,
+        "name": "BS. Trần Minh Hùng",
+        "specialty": "HO_HAP",
+        "city": "Đà Nẵng",
+        "supports_online": true,
+        "active": true,
+        "price": 250000,
+        "available_slots": [
+          {
+            "id": 103,
+            "doctor_id": 2,
+            "date": "2026-07-02",
+            "start_time": "10:00",
+            "end_time": "10:30",
+            "is_booked": false,
+            "index": 1
+          }
+        ],
+        "index": 2
+      },
+      {
+        "id": 3,
+        "name": "BS. Lê Thị Mai",
+        "specialty": "NOI_TONG_QUAT",
+        "city": "Đà Nẵng",
+        "supports_online": true,
+        "active": true,
+        "price": 180000,
+        "available_slots": [
+          {
+            "id": 104,
+            "doctor_id": 3,
+            "date": "2026-07-03",
+            "start_time": "14:00",
+            "end_time": "14:30",
+            "is_booked": false,
+            "index": 1
+          }
+        ],
+        "index": 3
+      }
+    ],
+    "available_slots": [
+      {
+        "id": 101,
+        "doctor_id": 1,
+        "date": "2026-07-02",
+        "start_time": "08:00",
+        "end_time": "08:30",
+        "is_booked": false,
+        "index": 1
+      },
+      {
+        "id": 102,
+        "doctor_id": 1,
+        "date": "2026-07-02",
+        "start_time": "09:00",
+        "end_time": "09:30",
+        "is_booked": false,
+        "index": 2
+      }
+    ],
+    "selected_doctor": {
+      "id": 1,
+      "name": "BS. Nguyễn Văn An",
+      "specialty": "TAI_MUI_HONG",
+      "city": "Đà Nẵng",
+      "supports_online": true,
+      "active": true,
+      "price": 200000,
+      "available_slots": [
+        {
+          "id": 101,
+          "doctor_id": 1,
+          "date": "2026-07-02",
+          "start_time": "08:00",
+          "end_time": "08:30",
+          "is_booked": false,
+          "index": 1
+        },
+        {
+          "id": 102,
+          "doctor_id": 1,
+          "date": "2026-07-02",
+          "start_time": "09:00",
+          "end_time": "09:30",
+          "is_booked": false,
+          "index": 2
+        }
+      ],
+      "index": 1
+    },
+    "selected_slot": null,
+    "patient_name": null,
+    "patient_phone": null,
+    "reason": "ho đau họng 3 ngày",
+    "booking": null
+  },
+  "b521ba8c-65e3-42e0-88ca-87bf541e73b4": {
+    "state": "BOOKING_CREATED",
+    "collected_info": {
+      "symptoms": [
+        "ho đau họng"
+      ],
+      "duration": "3 ngày",
+      "consultation_type": "online",
+      "location": "Đà Nẵng",
+      "specialties": [
+        "TAI_MUI_HONG",
+        "HO_HAP",
+        "NOI_TONG_QUAT"
+      ],
+      "specialty": null
+    },
+    "recommended_doctors": [
+      {
+        "id": 1,
+        "name": "BS. Nguyễn Văn An",
+        "specialty": "TAI_MUI_HONG",
+        "city": "Đà Nẵng",
+        "supports_online": true,
+        "active": true,
+        "price": 200000,
+        "available_slots": [
+          {
+            "id": 101,
+            "doctor_id": 1,
+            "date": "2026-07-02",
+            "start_time": "08:00",
+            "end_time": "08:30",
+            "is_booked": false,
+            "index": 1
+          },
+          {
+            "id": 102,
+            "doctor_id": 1,
+            "date": "2026-07-02",
+            "start_time": "09:00",
+            "end_time": "09:30",
+            "is_booked": false,
+            "index": 2
+          }
+        ],
+        "index": 1
+      },
+      {
+        "id": 2,
+        "name": "BS. Trần Minh Hùng",
+        "specialty": "HO_HAP",
+        "city": "Đà Nẵng",
+        "supports_online": true,
+        "active": true,
+        "price": 250000,
+        "available_slots": [
+          {
+            "id": 103,
+            "doctor_id": 2,
+            "date": "2026-07-02",
+            "start_time": "10:00",
+            "end_time": "10:30",
+            "is_booked": false,
+            "index": 1
+          }
+        ],
+        "index": 2
+      },
+      {
+        "id": 3,
+        "name": "BS. Lê Thị Mai",
+        "specialty": "NOI_TONG_QUAT",
+        "city": "Đà Nẵng",
+        "supports_online": true,
+        "active": true,
+        "price": 180000,
+        "available_slots": [
+          {
+            "id": 104,
+            "doctor_id": 3,
+            "date": "2026-07-03",
+            "start_time": "14:00",
+            "end_time": "14:30",
+            "is_booked": false,
+            "index": 1
+          }
+        ],
+        "index": 3
+      }
+    ],
+    "available_slots": [
+      {
+        "id": 101,
+        "doctor_id": 1,
+        "date": "2026-07-02",
+        "start_time": "08:00",
+        "end_time": "08:30",
+        "is_booked": false,
+        "index": 1
+      },
+      {
+        "id": 102,
+        "doctor_id": 1,
+        "date": "2026-07-02",
+        "start_time": "09:00",
+        "end_time": "09:30",
+        "is_booked": false,
+        "index": 2
+      }
+    ],
+    "selected_doctor": {
+      "id": 1,
+      "name": "BS. Nguyễn Văn An",
+      "specialty": "TAI_MUI_HONG",
+      "city": "Đà Nẵng",
+      "supports_online": true,
+      "active": true,
+      "price": 200000,
+      "available_slots": [
+        {
+          "id": 101,
+          "doctor_id": 1,
+          "date": "2026-07-02",
+          "start_time": "08:00",
+          "end_time": "08:30",
+          "is_booked": false,
+          "index": 1
+        },
+        {
+          "id": 102,
+          "doctor_id": 1,
+          "date": "2026-07-02",
+          "start_time": "09:00",
+          "end_time": "09:30",
+          "is_booked": false,
+          "index": 2
+        }
+      ],
+      "index": 1
+    },
+    "selected_slot": {
+      "id": 101,
+      "doctor_id": 1,
+      "date": "2026-07-02",
+      "start_time": "08:00",
+      "end_time": "08:30",
+      "is_booked": false,
+      "index": 1
+    },
+    "patient_name": "Lê Ngọc Hoàn",
+    "patient_phone": "0868487499",
+    "reason": "ho đau họng 3 ngày",
+    "booking": {
+      "id": 1,
+      "doctor_id": 1,
+      "doctor_name": "BS. Nguyễn Văn An",
+      "slot_id": 101,
+      "date": "2026-07-02",
+      "start_time": "08:00",
+      "end_time": "08:30",
+      "patient_name": "Lê Ngọc Hoàn",
+      "patient_phone": "0868487499",
+      "reason": "ho đau họng 3 ngày",
+      "created_at": "2026-07-02T08:13:03Z"
+    }
+  }
+}
