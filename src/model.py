@@ -2,12 +2,14 @@ import torch
 import torch.nn as nn
 from transformers import AutoModel
 
-
+# Model ViHealthBERT dùng chung encoder cho 3 nhiệm vụ: intent, chuyên khoa và NER.
 class ViHealthBertMultiTask(nn.Module):
+    
+    # Tải encoder nền và tạo 3 head phân loại tương ứng với từng nhiệm vụ.
     def __init__(self, model_name, num_intents, num_specialties, num_ner_labels):
         super().__init__()
 
-        self.encoder = AutoModel.from_pretrained(model_name)
+        self.encoder = AutoModel.from_pretrained(model_name, use_safetensors=False)
         hidden_size = self.encoder.config.hidden_size
 
         self.dropout = nn.Dropout(0.2)
@@ -24,6 +26,7 @@ class ViHealthBertMultiTask(nn.Module):
         specialty_labels=None,
         ner_labels=None
     ):
+        # Chạy forward, trả logits và tính loss nếu batch có đủ nhãn huấn luyện.
         outputs = self.encoder(
             input_ids=input_ids,
             attention_mask=attention_mask

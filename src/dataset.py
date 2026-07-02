@@ -2,8 +2,10 @@ import json
 import torch
 from torch.utils.data import Dataset
 
-
+# Dataset đọc dữ liệu JSONL và chuyển từng mẫu thành tensor cho model multi-task.
 class MedicalChatbotDataset(Dataset):
+    
+    # Khởi tạo dataset, nạp dữ liệu và tạo bảng ánh xạ nhãn sang id.
     def __init__(self, data_path, tokenizer, labels, max_length=128):
         self.samples = []
         self.tokenizer = tokenizer
@@ -18,9 +20,11 @@ class MedicalChatbotDataset(Dataset):
                 if line.strip():
                     self.samples.append(json.loads(line))
 
+    # Trả về số lượng mẫu hiện có trong dataset.
     def __len__(self):
         return len(self.samples)
 
+    # Tokenize từng word thành subword và căn chỉnh nhãn NER theo subword.
     def tokenize_and_align_labels(self, tokens, ner_tags):
         if len(tokens) != len(ner_tags):
             raise ValueError(
@@ -90,6 +94,7 @@ class MedicalChatbotDataset(Dataset):
 
         return input_ids, attention_mask, ner_labels
 
+    # Lấy một mẫu theo index và trả về các tensor đầu vào/nhãn cho DataLoader.
     def __getitem__(self, idx):
         item = self.samples[idx]
 
